@@ -2,7 +2,7 @@ from openai import OpenAI
 import requests
 
 client = OpenAI(
-    api_key='AIzaSyAL1xcFHoDLcZ7iPYD1JbxOMC0OH47Q5qE',
+    api_key=#API key here,
     base_url='https://generativelanguage.googleapis.com/v1beta/'
 )
 
