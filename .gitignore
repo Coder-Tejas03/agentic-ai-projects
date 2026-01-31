@@ -1,0 +1,32 @@
+# =====================
+# Secrets / env files
+# =====================
+.env
+.env/
+.env.*
+!.env.example
+
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env-venv/
+
+# =====================
+# Docker
+# =====================
+docker-data/
+**/docker-data/
+*.log
+
+# =====================
+# Editor / OS
+# =====================
+.vscode/
+.DS_Store
+Thumbs.db
